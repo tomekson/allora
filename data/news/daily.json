@@ -1,26 +1,32 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "source": "Wikipedia: Portál:Aktuality + Portal:Current events (CC BY-SA 4.0)",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_29",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_November_30",
   "translator": "Google Translate",
   "stories": [
     {
-      "en": "Commission prepares for temporary flexibility for plug-in hybrid electric vehicles.",
-      "it": "La Commissione si prepara a una flessibilità temporanea per i veicoli elettrici ibridi ricaricabili.",
-      "cz": "Komise se připravuje na dočasnou flexibilitu pro plug-in hybridní elektrická vozidla. Evropská komise dnes konzultuje s Technickým výborem pro motorová vozidla (TCMV) složeným ze zástupců členských států změny pravidel pro schvalování typu (Euro 6 a Euro 7) s cílem odložit do 1.",
+      "en": "President von der Leyen receives Blueprint to power Europe's economy with industrial AI.",
+      "it": "La presidente von der Leyen riceve il piano per alimentare l'economia europea con l'IA industriale.",
+      "cz": "Předsedkyně von der Leyenová obdržela plán na podporu evropského hospodářství pomocí průmyslové umělé inteligence.",
       "origin": "eu"
     },
     {
-      "en": "Temu commits to complying with EU consumer protection rules following action by national authorities.",
-      "it": "Temu si impegna a rispettare le norme dell'UE in materia di protezione dei consumatori a seguito dell'azione delle autorità nazionali.",
-      "cz": "Společnost Temu se zavazuje dodržovat pravidla EU na ochranu spotřebitele v návaznosti na opatření vnitrostátních orgánů.",
+      "en": "Commission accepts Meta's commitments under the DSA to simplify reporting illegal content and challenging content moderation.",
+      "it": "La Commissione accetta gli impegni assunti da Meta nell'ambito del regolamento sui servizi digitali per semplificare la segnalazione dei contenuti illegali e contrastare la moderazione dei contenuti.",
+      "cz": "Komise přijímá závazky společnosti Meta podle nařízení o digitálních službách zjednodušit oznamování nezákonného obsahu a zpochybnit moderování obsahu.",
       "origin": "eu"
     },
     {
-      "en": "Commission unconditionally approves Deutsche Börse's acquisition of Allfunds. The European Commission has unconditionally approved, under the EU Merger Regulation, the proposed acquisition by Deutsche Börse of Allfunds.",
-      "it": "La Commissione approva senza condizioni l'acquisizione di Allfunds da parte di Deutsche Börse. La Commissione europea ha approvato senza condizioni, ai sensi del regolamento UE sulle concentrazioni, la proposta di acquisizione di Allfunds da parte di Deutsche Börse.",
-      "cz": "Komise bezpodmínečně schválila akvizici společnosti Allfunds společností Deutsche Börse. Evropská komise bezpodmínečně schválila v souladu s nařízením EU o fúzích navrhovanou akvizici společnosti Allfunds společností Deutsche Börse.",
+      "en": "Commission partially greenlights Romania's final payment request for €6 billion under NextGenerationEU. Today, the European Commission partially greenlighted Romania's sixth and final payment request for €6 billion under the Recovery and Resilience Facility (RRF), the centrepiece of NextGenerationEU.",
+      "it": "La Commissione dà il via libera parziale alla richiesta di pagamento finale della Romania di 6 miliardi di euro nell'ambito di NextGenerationEU. Oggi, la Commissione europea ha dato il via libera parziale alla sesta e ultima richiesta di pagamento della Romania di 6 miliardi di euro nell'ambito del Dispositivo per la ripresa e la resilienza (RRF), fulcro di NextGenerationEU.",
+      "cz": "Komise částečně schválila poslední žádost Rumunska o platbu ve výši 6 miliard eur v rámci programu NextGenerationEU. Evropská komise dnes částečně schválila šestou a zároveň poslední žádost Rumunska o platbu ve výši 6 miliard eur v rámci nástroje na podporu oživení a odolnosti (RRF), který je ústředním prvkem programu NextGenerationEU.",
       "origin": "eu"
+    },
+    {
+      "en": "Modern security features to complement the traditional design of Czech banknotes. The Czech National Bank is modernising Czech banknotes. ...",
+      "it": "Caratteristiche di sicurezza moderne a complemento del design tradizionale delle banconote ceche. La Banca Nazionale Ceca sta modernizzando le banconote ceche.",
+      "cz": "Moderní ochranné prvky doplňující tradiční design českých bankovek. Česká národní banka modernizuje české bankovky. ...",
+      "origin": "econ"
     },
     {
       "en": "Tomáš Klíma to head the Architecture and IT Security Division. Tomáš Klíma will become Director of the Architecture and IT Security Division of the Information Systems Department at the Czech National Bank on 1 December 2026. ...",
@@ -29,28 +35,16 @@
       "origin": "econ"
     },
     {
-      "en": "CNB leaves the countercyclical capital buffer rate and mortgage lending rules unchanged. At its financial stability meeting on 25 November, the Bank Board of the Czech National Bank (CNB) decided to keep the countercyclical capital buffer rate at its current level of 1.5%. ...",
-      "it": "La Banca Nazionale Ceca (CNB) lascia invariati il coefficiente di riserva di capitale anticiclica e le regole per la concessione di mutui. Nella riunione sulla stabilità finanziaria del 25 novembre, il Consiglio di amministrazione della Banca Nazionale Ceca (CNB) ha deciso di mantenere il coefficiente di riserva di capitale anticiclica al livello attuale dell'1,5%.",
-      "cz": "ČNB ponechává sazbu proticyklické kapitálové rezervy a pravidla pro hypoteční úvěry beze změny. Bankovní rada České národní banky (ČNB) na svém zasedání o finanční stabilitě dne 25. listopadu rozhodla ponechat sazbu proticyklické kapitálové rezervy na současné úrovni 1,5 %. ...",
+      "en": "Industrial and Construction producer prices - October 2026. In October 2026, industrial producer prices increased by 1.6% on the previous month and by 16.0% year over year. The construction producer prices of buildings increased by 0.4% over September and by 3.3% year over year",
+      "it": "Prezzi alla produzione per il settore industriale e delle costruzioni - ottobre 2026. Nell'ottobre 2026, i prezzi alla produzione per il settore industriale sono aumentati dell'1,6% rispetto al mese precedente e del 16,0% su base annua. I prezzi alla produzione per il settore delle costruzioni (edifici) sono aumentati dello 0,4% rispetto a settembre e del 3,3% su base annua.",
+      "cz": "Ceny průmyslových a stavebních výrobců - říjen 2026. V říjnu 2026 se ceny průmyslových výrobců zvýšily o 1,6 % oproti předchozímu měsíci a o 16,0 % meziročně. Ceny stavebních výrobců budov se meziročně zvýšily o 0,4 % a meziročně o 3,3 %.",
       "origin": "econ"
     },
     {
-      "en": "Foreign trade with non-EU countries - October 2026. In October 2026, in seasonally adjusted terms, exports decreased by 1.8%, while imports increased by 10.7%, compared with September. The trade balance with non-EU27 countries registered a surplus of 2,337 million euro",
-      "it": "Scambi commerciali con paesi extra-UE - ottobre 2026. Nell'ottobre 2026, a dati destagionalizzati, le esportazioni sono diminuite dell'1,8%, mentre le importazioni sono aumentate del 10,7% rispetto a settembre. La bilancia commerciale con i paesi extra-UE27 ha registrato un surplus di 2.337 milioni di euro.",
-      "cz": "Zahraniční obchod se zeměmi mimo EU - říjen 2026. V říjnu 2026 se sezónně očištěný vývoz ve srovnání se zářím snížil o 1,8 %, zatímco dovoz se zvýšil o 10,7 %. Obchodní bilance se zeměmi mimo EU27 vykázala přebytek ve výši 2 337 milionů eur.",
+      "en": "Consumer prices (provisional data) - November 2026. According to preliminary estimates, in November 2026 the Italian consumer price index for the whole nation (NIC) was -0.3% compared with the previous month and +5.5% on annual basis (the same as in October)",
+      "it": "Prezzi al consumo (dati provvisori) - Novembre 2026. Secondo le stime preliminari, a novembre 2026 l'indice dei prezzi al consumo italiano per l'intera nazione (NIC) è stato del -0,3% rispetto al mese precedente e del +5,5% su base annua (lo stesso di ottobre).",
+      "cz": "Spotřebitelské ceny (předběžné údaje) - listopad 2026. Podle předběžných odhadů činil index spotřebitelských cen (NIC) v Itálii v listopadu 2026 v porovnání s předchozím měsícem -0,3 % a meziročně +5,5 % (stejně jako v říjnu).",
       "origin": "econ"
-    },
-    {
-      "en": "Turnover of industry and services – September 2026. In September 2026 the calendar adjusted industry turnover index was up 5.6% in value year over year. The turnover index for services increased by 5.3% in value",
-      "it": "Fatturato dell'industria e dei servizi - settembre 2026. A settembre 2026 l'indice del fatturato industriale, corretto per il calendario, è aumentato del 5,6% in valore su base annua. L'indice del fatturato dei servizi è aumentato del 5,3% in valore.",
-      "cz": "Tržby v průmyslu a službách – září 2026. V září 2026 se kalendářně očištěný index obratu v průmyslu meziročně zvýšil o 5,6 %. Index obratu ve službách se zvýšil o 5,3 %.",
-      "origin": "econ"
-    },
-    {
-      "en": "United Fidelity Bank of Indiana, United States, is shut down by the Office of the Comptroller of the Currency, after regulators found the bank likely to default on its debts. With around $5.9 billion in assets, it is the largest bank failure in the U.S. since Republic First Bancorp's in 2024.",
-      "it": "La United Fidelity Bank dell'Indiana, negli Stati Uniti, è stata chiusa dall'Office of the Comptroller of the Currency, dopo che le autorità di vigilanza hanno riscontrato un'elevata probabilità di insolvenza. Con circa 5,9 miliardi di dollari di attività, si tratta del più grande fallimento bancario negli Stati Uniti dal 2024, anno in cui si è verificato quello di Republic First Bancorp.",
-      "cz": "Úřad kontrolora měny (Office of the Comproller of the Currency) uzavřel banku United Fidelity Bank of Indiana ve Spojených státech poté, co regulační orgány shledaly banku pravděpodobnou v selhání při splácení dluhů. S aktivy ve výši přibližně 5,9 miliard dolarů se jedná o největší bankovní krach v USA od krachu Republic First Bancorp v roce 2024.",
-      "origin": "world"
     },
     {
       "en": "Border Guard Bangladesh deploys 120 platoons across Dhaka and six other districts, including 56 in Gopalganj, under instructions from the Ministry of Home Affairs to strengthen security and surveillance at key installations and industrial zones.",
@@ -59,53 +53,59 @@
       "origin": "world"
     },
     {
-      "en": "Swiss citizens vote on four ballot measures, deciding upon increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for married couples, and the potential easement of export restrictions on weapons.",
-      "it": "I cittadini svizzeri voteranno su quattro proposte referendarie, decidendo in merito ad aumenti dell'IVA per il finanziamento delle pensioni, a proposte per limitare l'uso dei fuochi d'artificio al fine di ridurre l'inquinamento acustico, a modifiche fiscali per le coppie sposate e al potenziale allentamento delle restrizioni all'esportazione di armi.",
-      "cz": "Švýcarští občané hlasovali o čtyřech návrzích, mezi nimiž bylo zvýšení daně z přidané hodnoty pro financování důchodů, návrhy na omezení ohňostrojů za účelem snížení hlukového znečištění, změny daní pro manželské páry a možné zmírnění vývozních omezení zbraní.",
+      "en": "Swiss citizens vote on four ballot measures, deciding upon increases to the value-added tax for funding pensions, proposals to restrict fireworks to lower noise pollution, changes to taxes for married couples, and the potential easement of export restrictions on weapons. The firework initiative and the easement of export restrictions on weapons are accepted, while the value-added tax increase and joint taxation for married couples are rejected.",
+      "it": "I cittadini svizzeri hanno votato su quattro proposte referendarie, decidendo in merito all'aumento dell'IVA per il finanziamento delle pensioni, a proposte per limitare l'uso dei fuochi d'artificio al fine di ridurre l'inquinamento acustico, a modifiche alla tassazione per le coppie sposate e alla possibile attenuazione delle restrizioni all'esportazione di armi. L'iniziativa sui fuochi d'artificio e l'attenuazione delle restrizioni all'esportazione di armi sono state approvate, mentre l'aumento dell'IVA e la tassazione congiunta per le coppie sposate sono stati respinti.",
+      "cz": "Švýcarští občané hlasují o čtyřech návrzích, mezi něž patří zvýšení daně z přidané hodnoty pro financování důchodů, návrhy na omezení ohňostrojů za účelem snížení hlukového znečištění, změny daní pro manželské páry a možné zmírnění vývozních omezení zbraní. Iniciativa týkající se ohňostrojů a zmírnění vývozních omezení zbraní byly přijaty, zatímco zvýšení daně z přidané hodnoty a společné zdanění pro manželské páry byly zamítnuty.",
       "origin": "world"
     },
     {
-      "en": "Thousands of protesters demanding Albanian prime minister Edi Rama's resignation clash with police in Tirana, where officers use tear gas and water cannons. At least 30 people are injured, and three protesters are arrested.",
-      "it": "A Tirana, migliaia di manifestanti che chiedevano le dimissioni del primo ministro albanese Edi Rama si sono scontrati con la polizia, che ha fatto uso di gas lacrimogeni e cannoni ad acqua. Almeno 30 persone sono rimaste ferite e tre manifestanti sono stati arrestati.",
-      "cz": "Tisíce demonstrantů požadujících rezignaci albánského premiéra Ediho Ramy se v Tiraně střetly s policií, kde policisté použili slzný plyn a vodní děla. Nejméně 30 lidí bylo zraněno a tři demonstranti byli zatčeni.",
+      "en": "The Riksdag elects Ulf Kristersson for a second consecutive term as Swedish prime minister, following a split in the Centre Party and the abstention of the Sweden Democrats.",
+      "it": "Il Riksdag elegge Ulf Kristersson per un secondo mandato consecutivo come primo ministro svedese, a seguito di una spaccatura nel Partito di Centro e dell'astensione dei Democratici Svedesi.",
+      "cz": "Švédský švédský parlament (Riksdag) zvolil Ulfa Kristerssona na druhé funkční období po sobě jdoucím premiérem, a to po rozkolu ve Straně středu a zdržení se hlasování Švédských demokratů.",
       "origin": "world"
     },
     {
-      "en": "Spaniards vote to elect the new members of the Congress of Deputies and the Senate in a snap election.",
-      "it": "In elezioni anticipate, gli spagnoli votano per eleggere i nuovi membri del Congresso dei Deputati e del Senato.",
-      "cz": "Španělé v předčasných volbách zvolili nové členy Poslanecké sněmovny a Senátu.",
+      "en": "In Moldova, independent candidate Alexandr Stoianoglo is elected in the second round as the governor of Gagauzia, defeating PSRM candidate Fiodor Gagauz.",
+      "it": "In Moldavia, il candidato indipendente Alexandr Stoianoglo è stato eletto al secondo turno governatore della Gagauzia, sconfiggendo il candidato del PSRM Fiodor Gagauz.",
+      "cz": "V Moldavsku byl ve druhém kole voleb zvolen nezávislý kandidát Alexandr Stojanoglo guvernérem Gagauzska, když porazil kandidáta PSRM Fjodora Gagauze.",
       "origin": "world"
     },
     {
-      "en": "Did you know that the Luther Draffen Bridge was the first bridge where prefabricated tied-arches were slid horizontally into place during construction?",
-      "it": "Sapevate che il ponte Luther Draffen è stato il primo ponte in cui gli archi prefabbricati a tiranti sono stati fatti scorrere orizzontalmente in posizione durante la costruzione?",
-      "cz": "Věděli jste, že most Luthera Draffena byl prvním mostem, u kterého byly během stavby horizontálně zasouvány prefabrikované vázané oblouky?",
+      "en": "Amid a high turnout, the conservative People's Party, led by opposition leader Alberto Núñez Feijóo, wins a plurality of seats in the Cortes Generales, likely ending the premiership of Pedro Sánchez. Feijóo is expected to need the support of the populist right Vox to govern.",
+      "it": "Con un'elevata affluenza alle urne, il Partito Popolare conservatore, guidato dal leader dell'opposizione Alberto Núñez Feijóo, ha ottenuto la maggioranza relativa dei seggi alle Cortes Generales, ponendo probabilmente fine al mandato di Pedro Sánchez. Si prevede che Feijóo avrà bisogno del sostegno del partito populista di destra Vox per governare.",
+      "cz": "Konzervativní Lidová strana vedená opozičním lídrem Albertem Núñezem Feijóem získává za vysoké volební účasti většinu křesel v Cortes Generales, což pravděpodobně ukončí premiérský mandát Pedra Sáncheze. Očekává se, že Feijóo bude k vládnutí potřebovat podporu populistické pravice Vox.",
+      "origin": "world"
+    },
+    {
+      "en": "Did you know that the gravesite of dance caller Dudley Laufman (video shown) was marked by a bouquet of timothy grass?",
+      "it": "Sapevate che la tomba del maestro di ballo Dudley Laufman (video mostrato) era contrassegnata da un mazzo di erba timotea?",
+      "cz": "Věděli jste, že hrob tanečního komentátora Dudleyho Laufmana (video je zobrazeno) byl označen kyticí bojínku?",
       "origin": "dyk"
     },
     {
-      "en": "Did you know that a Spanish poem by Mercedes Roffé included complex wordplay that she asked her translators to reproduce in their respective languages?",
-      "it": "Sapevate che una poesia spagnola di Mercedes Roffé conteneva un complesso gioco di parole che l'autrice chiese ai suoi traduttori di riprodurre nelle rispettive lingue?",
-      "cz": "Věděli jste, že španělská báseň Mercedes Rofféové obsahovala složité slovní hříčky, které požádala své překladatele, aby je reprodukovali do svých příslušných jazyků?",
+      "en": "Did you know that French gynaecologist Michèle Barzach was recognised for her \"political courage in the face of AIDS\" as health minister?",
+      "it": "Sapevate che la ginecologa francese Michèle Barzach è stata premiata per il suo \"coraggio politico di fronte all'AIDS\" quando era ministro della Salute?",
+      "cz": "Věděli jste, že francouzská gynekoložka Michèle Barzach byla jako ministryně zdravotnictví oceněna za svou „politickou odvahu tváří v tvář boji s AIDS“?",
       "origin": "dyk"
     }
   ],
   "article": {
-    "topic": "Aftermath of the July Uprising",
-    "url": "https://en.wikipedia.org/wiki/Aftermath_of_the_July_Uprising",
-    "en": "Significant political, constitutional, and social changes in Bangladesh followed the July Uprising of 2024 and the resignation of Prime Minister Sheikh Hasina. The uprising was initially sparked by widespread public protests and calls for reform, led to major changes in Bangladesh's political landscape.\nIn the immediate aftermath of the uprising, the country faced violent unrest, a constitutional crisis and the formation of the interim government. These events prompted further protests and calls for reform, as well as extensive investigations. The entire period marked a pivotal moment in the nation's history, as it reshaped the country's governance, legal framework, and social fabric.",
-    "it": "In seguito alla Rivolta di luglio del 2024 e alle dimissioni del Primo Ministro Sheikh Hasina, il Bangladesh ha subito profondi cambiamenti politici, costituzionali e sociali. La rivolta, inizialmente scatenata da diffuse proteste popolari e richieste di riforme, ha portato a importanti trasformazioni nel panorama politico del Bangladesh.\nNell'immediato periodo successivo alla rivolta, il Paese ha dovuto affrontare violenti disordini, una crisi costituzionale e la formazione di un governo provvisorio. Questi eventi hanno innescato ulteriori proteste e richieste di riforme, nonché approfondite indagini. L'intero periodo ha rappresentato un momento cruciale nella storia della nazione, in quanto ha ridefinito la governance, il quadro giuridico e il tessuto sociale del Paese.",
-    "cz": "Po červencovém povstání v roce 2024 a rezignaci premiérky Šejk Hasiny následovaly v Bangladéši významné politické, ústavní a sociální změny. Povstání bylo původně vyvoláno rozsáhlými veřejnými protesty a výzvami k reformám, které vedly k zásadním změnám v politické krajině Bangladéše.\nBezprostředně po povstání čelila země násilným nepokojům, ústavní krizi a vzniku prozatímní vlády. Tyto události vedly k dalším protestům a výzvám k reformám, stejně jako k rozsáhlému vyšetřování. Celé toto období znamenalo klíčový okamžik v historii národa, protože změnilo správu věcí veřejných, právní rámec a sociální strukturu země."
+    "topic": "2026 Bangladesh garment workers protests",
+    "url": "https://en.wikipedia.org/wiki/2026_Bangladesh_garment_workers_protests",
+    "en": "A series of labour demonstrations organized by workers in the ready-made garment industry have taken place in Bangladesh, demanding an increase in the sector's minimum monthly wage from ৳12,500 (US$100) to ৳30,000 (US$240). The protests began in August 2026, and escalated in late-October and early-November 2026 in the industrial areas of Ashulia, Gazipur and Dhaka. On 1 November 2026, the government announced the formation of a six-member Minimum Wage Board including factory owners, though protests continued after the announcement due to workers' demands continuing to be unmet by their employers.",
+    "it": "In Bangladesh si è svolta una serie di manifestazioni di lavoratori organizzate dall'industria dell'abbigliamento, con la richiesta di un aumento del salario minimo mensile da ৳12.500 (100 dollari USA) a ৳30.000 (240 dollari USA). Le proteste sono iniziate nell'agosto del 2026 e si sono intensificate tra la fine di ottobre e l'inizio di novembre dello stesso anno nelle zone industriali di Ashulia, Gazipur e Dhaka. Il 1° novembre 2026, il governo ha annunciato la creazione di una commissione per il salario minimo composta da sei membri, tra cui i proprietari delle fabbriche. Tuttavia, le proteste sono continuate anche dopo l'annuncio, poiché le richieste dei lavoratori non sono state soddisfatte dai datori di lavoro.",
+    "cz": "V Bangladéši proběhla série demonstrací organizovaných dělníky v oděvním průmyslu, kteří požadují zvýšení minimální měsíční mzdy v tomto odvětví z 12 500 ৳ (100 USD) na 30 000 ৳ (240 USD). Protesty začaly v srpnu 2026 a eskalovaly koncem října a začátkem listopadu 2026 v průmyslových oblastech Ashulia, Gazipur a Dháka. Dne 1. listopadu 2026 vláda oznámila vytvoření šestičlenné Rady pro minimální mzdu, jejíž součástí budou i majitelé továren, ačkoli protesty pokračovaly i po oznámení, protože požadavky dělníků jejich zaměstnavatelé nadále neuspokojovali."
   },
   "shadows": [
     {
-      "it": "La Commissione si prepara a una flessibilità temporanea per i veicoli elettrici ibridi ricaricabili.",
-      "cz": "Komise se připravuje na dočasnou flexibilitu pro plug-in hybridní elektrická vozidla.",
-      "phon": "[la kom-mis-SÍO-ne si pre-PÁ-ra a u-na fles-si-bi-li-TÁ tem-po-RÁ-nea per i vei-KÓ-li e-lett-RÍ-či ib-RÍ-di ri-ka-ri-ka-BÍ-li]"
+      "it": "La presidente von der Leyen riceve il piano per alimentare l'economia europea con l'IA industriale.",
+      "cz": "Předsedkyně von der Leyenová obdržela plán na podporu evropského hospodářství pomocí průmyslové umělé inteligence.",
+      "phon": "[la pre-zi-DÉN-te von der LÉ-yen ri-ČÉ-ve il PÍA-no per a-li-men-TÁ-re le-ko-NÓ-mia eu-RÓ-pea kon lia in-dust-RÍA-le]"
     },
     {
-      "it": "La Commissione approva senza condizioni l'acquisizione di Allfunds da parte di Deutsche Börse.",
-      "cz": "Komise bezpodmínečně schválila akvizici společnosti Allfunds společností Deutsche Börse.",
-      "phon": "[la kom-mis-SÍO-ne app-RÓ-va SÉN-ca kon-di-CÍO-ni lakk-vi-zi-CÍO-ne di ÁLL-funds da PÁR-te di DÉUTS-ke brse]"
+      "it": "Caratteristiche di sicurezza moderne a complemento del design tradizionale delle banconote ceche.",
+      "cz": "Moderní ochranné prvky doplňující tradiční design českých bankovek.",
+      "phon": "[ka-rat-te-ris-TÍ-ke di si-ku-RÉC-ca mo-DÉR-ne a komp-le-MÉN-to del DÉ-ziň tra-di-cio-NÁ-le DÉL-le ban-ko-NÓ-te ČÉ-ke]"
     },
     {
       "it": "Tomáš Klíma alla guida della Divisione Architettura e Sicurezza Informatica.",
@@ -113,19 +113,19 @@
       "phon": "[tom klma ÁL-la GÚI-da DÉL-la di-vi-ZÍO-ne ar-ki-tet-TÚ-ra e si-ku-RÉC-ca in-for-ma-TÍ-ka]"
     },
     {
-      "it": "Scambi commerciali con paesi extra-UE - ottobre 2026.",
-      "cz": "Zahraniční obchod se zeměmi mimo EU - říjen 2026.",
-      "phon": "[SKÁM-bi kom-mer-ČÁ-li kon PÁE-zi ÉXT-raue ot-TÓB-re]"
+      "it": "Prezzi alla produzione per il settore industriale e delle costruzioni - ottobre 2026.",
+      "cz": "Ceny průmyslových a stavebních výrobců - říjen 2026.",
+      "phon": "[PRÉC-ci ÁL-la pro-du-CÍO-ne per il set-TÓ-re in-dust-RÍA-le e DÉL-le kost-ru-CÍO-ni ot-TÓB-re]"
     },
     {
-      "it": "Fatturato dell'industria e dei servizi - settembre 2026.",
-      "cz": "Tržby v průmyslu a službách – září 2026.",
-      "phon": "[fat-tu-RÁ-to del-lin-DÚST-ria e dei ser-VÍ-ci set-TÉMB-re]"
+      "it": "Prezzi al consumo (dati provvisori) - Novembre 2026.",
+      "cz": "Spotřebitelské ceny (předběžné údaje) - listopad 2026.",
+      "phon": "[PRÉC-ci al kon-SÚ-mo DÁ-ti prov-vi-ZÓ-ri no-VÉMB-re]"
     }
   ],
   "shadow": {
-    "it": "La Commissione si prepara a una flessibilità temporanea per i veicoli elettrici ibridi ricaricabili.",
-    "cz": "Komise se připravuje na dočasnou flexibilitu pro plug-in hybridní elektrická vozidla.",
-    "phon": "[la kom-mis-SÍO-ne si pre-PÁ-ra a u-na fles-si-bi-li-TÁ tem-po-RÁ-nea per i vei-KÓ-li e-lett-RÍ-či ib-RÍ-di ri-ka-ri-ka-BÍ-li]"
+    "it": "La presidente von der Leyen riceve il piano per alimentare l'economia europea con l'IA industriale.",
+    "cz": "Předsedkyně von der Leyenová obdržela plán na podporu evropského hospodářství pomocí průmyslové umělé inteligence.",
+    "phon": "[la pre-zi-DÉN-te von der LÉ-yen ri-ČÉ-ve il PÍA-no per a-li-men-TÁ-re le-ko-NÓ-mia eu-RÓ-pea kon lia in-dust-RÍA-le]"
   }
 }
