@@ -1,9 +1,29 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "source": "Wikipedia: Portál:Aktuality + Portal:Current events (CC BY-SA 4.0)",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_12",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
   "translator": "MyMemory (Google nedostupný)",
   "stories": [
+    {
+      "it": "Una serie di esplosioni in una fabbrica di esplosivi nella città serba di Barič ha ucciso diverse persone e ne ha ferite circa altre 700. Le esplosioni hanno danneggiato gran parte della città e i suoi abitanti sono stati evacuati.",
+      "cz": "Série explozí v továrně na výbušniny v srbském městě Barič zabila několik lidí a zranila přibližně 700 dalších. Výbuchy poškodily většinu města a jeho obyvatelé byli evakuováni.",
+      "origin": "cz"
+    },
+    {
+      "it": "Il forte vento ha interrotto la fornitura di energia elettrica a migliaia di abitazioni nella Boemia meridionale e centrale. I vigili del fuoco di entrambe le regioni sono intervenuti per alberi caduti; quelli della Boemia meridionale hanno registrato 50 interventi.",
+      "cz": "Silný vítr přerušil dodávky elektřiny tisícům domácností v jižních a středních Čechách. Hasiči v obou krajích zasahovali u popadaných stromů, jihočeští evidovali 50 výjezdů.",
+      "origin": "cz"
+    },
+    {
+      "it": "Il Presidente Petr Pavel ha ricevuto il Primo Ministro indiano Narendra Modi al Castello di Praga.",
+      "cz": "Prezident Petr Pavel přijal na Pražském hradě indického premiéra Naréndru Módího.",
+      "origin": "cz"
+    },
+    {
+      "it": "Il primo ministro ceco Andrej Babiš ha ricevuto nel Palazzo Straka il primo ministro indiano Narendra Modi, che ha visitato la Repubblica Ceca per la prima volta dalla nascita della Repubblica indipendente.",
+      "cz": "Český premiér Andrej Babiš přijal ve Strakově akademii indického premiéra Naréndru Módího, který navštívil Česko poprvé od vzniku samostatné republiky.",
+      "origin": "cz"
+    },
     {
       "en": "Commission welcomes political agreement on European Business Wallets. The European Commission welcomes the political agreement by the European Parliament and the Council on the European Business Wallets",
       "it": "La Commissione accoglie con favore l'accordo politico sui portafogli europei delle imprese. La Commissione europea accoglie con favore l'accordo politico del Parlamento europeo e del Consiglio sui portafogli europei delle imprese",
@@ -21,10 +41,51 @@
       "it": "Domande e risposte sulla relazione sull'assegnazione e sull'impatto delle obbligazioni verdi NGEU. Perché l'UE emette obbligazioni verdi?Le obbligazioni verdi di NextGenerationEU (NGEU) offrono agli investitori l'opportunità di sostenere il finanziamento di a...",
       "cz": "Otázky a odpovědi týkající se alokace zelených dluhopisů NGEU a zprávy o dopadu. Proč EU vydává zelené dluhopisy?Zelené dluhopisy NextGenerationEU (NGEU) poskytují investorům příležitost podpořit financování činností v oblasti klimatu a živo...",
       "origin": "eu"
+    },
+    {
+      "en": "Export of Italian Regions - Q3 2026. In Q3 2026, exports increased in seasonally-adjusted terms, compared with the previous period, for the South and Islands (+5.3%), for the Centre (+1.6%) and for the North-west (+1.2%) while decreased for the North-east (-1.6%)",
+      "it": "Esportazioni delle regioni italiane - terzo trimestre 2026. Nel terzo trimestre del 2026, le esportazioni sono aumentate in termini destagionalizzati, rispetto al periodo precedente, per il Sud e le Isole (+5,3%), per il Centro (+1,6%) e per il Nord-Ovest (+1,2%), mentre sono diminuite per il Nord-Est (-1,6%).",
+      "cz": "Vývoz italských regionů – 3. čtvrtletí 2026. Ve 3. čtvrtletí roku 2026 se vývoz po očištění od sezónních vlivů ve srovnání s předchozím obdobím zvýšil v případě jihu a ostrovů (+5,3 %), střední části (+1,6 %) a severozápadu (+1,2 %), zatímco v případě severovýchodu došlo k jeho poklesu (-1,6 %).",
+      "origin": "econ"
+    },
+    {
+      "en": "Labour market - Q3 2026. In Q3 2026 the number of employed persons decreased by 33 thousand, -0.1% compared to Q2",
+      "it": "Mercato del lavoro - terzo trimestre 2026. Nel terzo trimestre del 2026 il numero di persone occupate è diminuito di 33 mila unità, pari a -0,1% rispetto al secondo trimestre",
+      "cz": "Trh práce – 3. čtvrtletí 2026. Ve 3. čtvrtletí roku 2026 se počet zaměstnaných osob snížil o 33 tisíc, což představuje pokles o 0,1 % ve srovnání se 2. čtvrtletím.",
+      "origin": "econ"
+    },
+    {
+      "en": "King Philippe accepts the resignation of Belgian prime minister Bart De Wever following budget negotiations failure. De Wever assumes a caretaker position until a new prime minister is appointed.",
+      "it": "Il re Filippo accetta le dimissioni del primo ministro belga Bart De Wever a seguito del fallimento dei negoziati sul bilancio. De Wever assume la carica di facente funzione fino alla nomina di un nuovo Primo Ministro.",
+      "cz": "Král Filip přijal rezignaci belgického premiéra Barta De Wevera po neúspěšných rozpočtových jednáních. De Wever převezme dočasnou funkci, dokud nebude jmenován nový předseda vlády.",
+      "origin": "world"
+    },
+    {
+      "en": "Moldova's unrecognized separatist region of Transnistria holds presidential elections that are managed by Sheriff. The only two approved candidates are deputy prime minister Vitali Neagu and parliament member Vadim Kravchuk.",
+      "it": "La Transnistria, regione separatista non riconosciuta della Moldavia, tiene le elezioni presidenziali gestite da Sheriff. Gli unici due candidati approvati sono il vice primo ministro Vitali Neagu e il deputato Vadim Kravchuk.",
+      "cz": "V neuznané separatistické oblasti Moldavska Podněstří se konají prezidentské volby, které řídí společnost Sheriff. Jedinými dvěma schválenými kandidáty jsou vicepremiér Vitalij Neagu a poslanec Vadim Kravčuk.",
+      "origin": "world"
+    },
+    {
+      "en": "Did you know that Chen Le-han helped to crack down on her country's largest amphetamine lab?",
+      "it": "Sapevi che Chen Le-han ha contribuito a smantellare il più grande laboratorio di anfetamine del suo Paese?",
+      "cz": "Věděli jste, že Čchen Le-chan pomohla odhalit největší laboratoř na výrobu amfetaminu ve své zemi?",
+      "origin": "dyk"
+    },
+    {
+      "en": "Did you know that The Guardian described Taylor Swift's \"Cleveland!\" as a \"cut-and-shut of two of her worst songs ever\"?",
+      "it": "Sapevi che The Guardian ha descritto \"Cleveland!\" di Taylor Swift come un \"taglia e cuci di due delle sue peggiori canzoni di sempre\"?",
+      "cz": "Věděli jste, že The Guardian popsal píseň Taylor Swift „Cleveland!“ jako „spojení dvou jejích nejhorších písní všech dob“?",
+      "origin": "dyk"
     }
   ],
   "article": null,
   "shadows": [
+    {
+      "it": "Il Presidente Petr Pavel ha ricevuto il Primo Ministro indiano Narendra Modi al Castello di Praga.",
+      "cz": "Prezident Petr Pavel přijal na Pražském hradě indického premiéra Naréndru Módího.",
+      "phon": "[il pre-zi-DÉN-te petr PÁ-vel a ri-če-VÚ-to il PRÍ-mo mi-NÍST-ro in-DÍA-no na-RÉND-ra MÓ-di al kas-TÉL-lo di PRÁ-ga]"
+    },
     {
       "it": "La Commissione accoglie con favore l'accordo politico sui portafogli europei delle imprese.",
       "cz": "Komise vítá politickou dohodu o evropských podnikatelských peněženkách.",
@@ -39,11 +100,26 @@
       "it": "Domande e risposte sulla relazione sull'assegnazione e sull'impatto delle obbligazioni verdi NGEU.",
       "cz": "Otázky a odpovědi týkající se alokace zelených dluhopisů NGEU a zprávy o dopadu.",
       "phon": "[do-MÁN-de e ris-PÓS-te SÚL-la re-la-CÍO-ne sul-las-se-ňa-CÍO-ne e sul-lim-PÁT-to DÉL-le obb-li-ga-CÍO-ni VÉR-di ndžeu]"
+    },
+    {
+      "it": "Esportazioni delle regioni italiane - terzo trimestre 2026.",
+      "cz": "Vývoz italských regionů – 3.",
+      "phon": "[es-por-ta-CÍO-ni DÉL-le re-DŽÓ-ni i-ta-LÍA-ne TÉR-co tri-MÉST-re]"
+    },
+    {
+      "it": "Mercato del lavoro - terzo trimestre 2026.",
+      "cz": "Trh práce – 3.",
+      "phon": "[mer-KÁ-to del la-VÓ-ro TÉR-co tri-MÉST-re]"
+    },
+    {
+      "it": "Sapevi che Chen Le-han ha contribuito a smantellare il più grande laboratorio di anfetamine del suo Paese?",
+      "cz": "Věděli jste, že Čchen Le-chan pomohla odhalit největší laboratoř na výrobu amfetaminu ve své zemi?",
+      "phon": "[sa-PÉ-vi ke ken lean a kont-ri-BÚI-to a sman-tel-LÁ-re il più GRÁN-de la-bo-ra-TÓ-rio di an-fe-ta-MÍ-ne del suo PÁE-ze]"
     }
   ],
   "shadow": {
-    "it": "La Commissione accoglie con favore l'accordo politico sui portafogli europei delle imprese.",
-    "cz": "Komise vítá politickou dohodu o evropských podnikatelských peněženkách.",
-    "phon": "[la kom-mis-SÍO-ne ak-KÓL-je kon fa-VÓ-re lak-KÓR-do po-li-TÍ-ko sui por-TÁ-folj eu-RÓ-pei DÉL-le imp-RÉ-ze]"
+    "it": "Il Presidente Petr Pavel ha ricevuto il Primo Ministro indiano Narendra Modi al Castello di Praga.",
+    "cz": "Prezident Petr Pavel přijal na Pražském hradě indického premiéra Naréndru Módího.",
+    "phon": "[il pre-zi-DÉN-te petr PÁ-vel a ri-če-VÚ-to il PRÍ-mo mi-NÍST-ro in-DÍA-no na-RÉND-ra MÓ-di al kas-TÉL-lo di PRÁ-ga]"
   }
 }
