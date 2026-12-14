@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "source": "Wikipedia: Portál:Aktuality + Portal:Current events (CC BY-SA 4.0)",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_13",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_14",
   "translator": "MyMemory (Google nedostupný)",
   "stories": [
     {
@@ -10,7 +10,7 @@
       "origin": "cz"
     },
     {
-      "it": "Il forte vento ha interrotto la fornitura di energia elettrica a migliaia di abitazioni nella Boemia meridionale e centrale. I vigili del fuoco di entrambe le regioni sono intervenuti per alberi caduti; quelli della Boemia meridionale hanno registrato 50 interventi.",
+      "it": "Il forte vento ha interrotto la fornitura di energia elettrica a migliaia di abitazioni nella Boemia meridionale e centrale. I vigili del fuoco di entrambe le regioni sono intervenuti per alberi caduti, quelli della Boemia meridionale hanno registrato 50 interventi.",
       "cz": "Silný vítr přerušil dodávky elektřiny tisícům domácností v jižních a středních Čechách. Hasiči v obou krajích zasahovali u popadaných stromů, jihočeští evidovali 50 výjezdů.",
       "origin": "cz"
     },
@@ -20,66 +20,85 @@
       "origin": "cz"
     },
     {
-      "it": "Il primo ministro ceco Andrej Babiš ha ricevuto nel Palazzo Straka il primo ministro indiano Narendra Modi, che ha visitato la Repubblica Ceca per la prima volta dalla nascita della Repubblica indipendente.",
-      "cz": "Český premiér Andrej Babiš přijal ve Strakově akademii indického premiéra Naréndru Módího, který navštívil Česko poprvé od vzniku samostatné republiky.",
-      "origin": "cz"
-    },
-    {
-      "en": "Commission welcomes political agreement on European Business Wallets. The European Commission welcomes the political agreement by the European Parliament and the Council on the European Business Wallets",
-      "it": "La Commissione accoglie con favore l'accordo politico sui portafogli europei delle imprese. La Commissione europea accoglie con favore l'accordo politico del Parlamento europeo e del Consiglio sui portafogli europei delle imprese",
-      "cz": "Komise vítá politickou dohodu o evropských podnikatelských peněženkách. Evropská komise vítá politickou dohodu Evropského parlamentu a Rady o evropských podnikatelských peněženkách",
+      "en": "Commission and High Representative present Blueprint to counter foreign information manipulation and interference.",
+      "it": "La Commissione e l'alto rappresentante presentano un piano per contrastare la manipolazione delle informazioni e le ingerenze da parte di attori stranieri.",
+      "cz": "Komise a vysoký představitel předložili plán pro boj proti zahraniční manipulaci s informacemi a vměšování. Evropská komise a vysoká představitelka Unie pro zahraniční věci a bezpečnostní politiku dnes zveřejnily plán pro boj proti zahraniční manipulaci s informacemi a vměšování.",
       "origin": "eu"
     },
     {
-      "en": "NextGenerationEU Green Bonds continue to support sustainable investments across Europe. The 2026 edition of the NextGenerationEU (NGEU) Green Bonds Annual Allocation and Impact Report published yesterday shows that funds raised via NGEU Green Bonds are contributing to an estimated 21.",
-      "it": "Le obbligazioni verdi NextGenerationEU continuano a sostenere gli investimenti sostenibili in tutta Europa.",
-      "cz": "Zelené dluhopisy NextGenerationEU nadále podporují udržitelné investice v celé Evropě.",
+      "en": "Commission welcomes new sanctions regime to fight migrant smuggling, human trafficking, and organised crime.",
+      "it": "La Commissione accoglie con favore il nuovo regime di sanzioni per combattere il traffico di migranti, la tratta di esseri umani e la criminalità organizzata.",
+      "cz": "Komise vítá nový režim sankcí pro boj proti převaděčství migrantů, obchodování s lidmi a organizované trestné činnosti.",
       "origin": "eu"
     },
     {
-      "en": "Questions and answers on the NGEU Green Bond Allocation and Impact Report. Why is the EU issuing green bonds? NextGenerationEU (NGEU) Green Bonds give investors the opportunity to support the financing of climate and environmental acti...",
-      "it": "Domande e risposte sulla relazione sull'assegnazione e sull'impatto delle obbligazioni verdi NGEU. Perché l'UE emette obbligazioni verdi?Le obbligazioni verdi di NextGenerationEU (NGEU) offrono agli investitori l'opportunità di sostenere il finanziamento di a...",
-      "cz": "Otázky a odpovědi týkající se alokace zelených dluhopisů NGEU a zprávy o dopadu. Proč EU vydává zelené dluhopisy?Zelené dluhopisy NextGenerationEU (NGEU) poskytují investorům příležitost podpořit financování činností v oblasti klimatu a živo...",
+      "en": "2026 EU Industrial Research &amp; Development Investment Scoreboard shows EU companies are stepping up investment in sectors driving competitiveness.",
+      "it": "Il quadro di valutazione degli investimenti in ricerca industriale e sviluppo dell'UE per il 2026 mostra che le imprese dell'UE stanno intensificando gli investimenti in settori che stimolano la competitività.",
+      "cz": "Průmyslový výzkum a inovace v EU v roce 2026; Srovnávací přehled investic do rozvoje ukazuje, že společnosti v EU zvyšují investice do odvětví, která podporují konkurenceschopnost.",
       "origin": "eu"
+    },
+    {
+      "en": "Pay at the CNB to rise by 4.5%. Staff pay at the Czech National Bank will increase by an average of 4.5% in 2027. This increase was agreed by the Bank Board and the trade union. ...",
+      "it": "Gli stipendi alla CNB aumenteranno del 4,5%. Nel 2027, le retribuzioni del personale della Banca Nazionale Ceca aumenteranno in media del 4,5%. Tale aumento è stato concordato dal Consiglio direttivo della Banca e dal sindacato.",
+      "cz": "Platy v ČNB se zvýší o 4,5 %. Odměny zaměstnanců České národní banky se v roce 2027 zvýší v průměru o 4,5 %. Na tomto zvýšení se dohodla bankovní rada a odborová organizace.",
+      "origin": "econ"
+    },
+    {
+      "en": "Instant payments to become available in euro; koruna instant payments are now the norm in the Czech Republic. , all banks in the Czech Republic will be required to receive instant payments in euro. ...",
+      "it": "I pagamenti istantanei diventeranno disponibili in euro; i pagamenti istantanei in corone ceche sono ormai la norma nella Repubblica Ceca. Tutte le banche della Repubblica Ceca saranno obbligate ad accettare pagamenti istantanei in euro.",
+      "cz": "Okamžité platby budou k dispozici v eurech; okamžité platby v korunách jsou nyní v České republice standardem. Všechny banky v České republice budou muset přijímat okamžité platby v eurech.",
+      "origin": "econ"
+    },
+    {
+      "en": "Consumer Spatial Price Indices - Year 2024. The process of progressive coverage of the expenditure aggregates continues within the experimental project aimed at providing an estimate of the consumer spatial prices indices at regional level (Sub National Spatial Price Indices or Regional Purchasing Power Parities)",
+      "it": "Indici spaziali dei prezzi al consumo - Anno 2024. Il processo di copertura progressiva degli aggregati di spesa prosegue nell'ambito del progetto sperimentale volto a fornire una stima degli indici dei prezzi spaziali al consumo a livello regionale (Indici dei prezzi spaziali subnazionali o Parità di potere d'acquisto regionali).",
+      "cz": "Prostorové indexy spotřebitelských cen – rok 2024. Proces postupného zahrnování výdajových agregátů pokračuje v rámci experimentálního projektu, jehož cílem je poskytnout odhad indexů prostorových cen spotřebitelů na regionální úrovni (subnárodní prostorové cenové indexy nebo regionální parity kupní síly).",
+      "origin": "econ"
     },
     {
       "en": "Export of Italian Regions - Q3 2026. In Q3 2026, exports increased in seasonally-adjusted terms, compared with the previous period, for the South and Islands (+5.3%), for the Centre (+1.6%) and for the North-west (+1.2%) while decreased for the North-east (-1.6%)",
-      "it": "Esportazioni delle regioni italiane - terzo trimestre 2026. Nel terzo trimestre del 2026, le esportazioni sono aumentate in termini destagionalizzati, rispetto al periodo precedente, per il Sud e le Isole (+5,3%), per il Centro (+1,6%) e per il Nord-Ovest (+1,2%), mentre sono diminuite per il Nord-Est (-1,6%).",
-      "cz": "Vývoz italských regionů – 3. čtvrtletí 2026. Ve 3. čtvrtletí roku 2026 se vývoz po očištění od sezónních vlivů ve srovnání s předchozím obdobím zvýšil v případě jihu a ostrovů (+5,3 %), střední části (+1,6 %) a severozápadu (+1,2 %), zatímco v případě severovýchodu došlo k jeho poklesu (-1,6 %).",
+      "it": "Esportazioni delle regioni italiane - T3 2026. Nel terzo trimestre del 2026, le esportazioni sono aumentate, in termini destagionalizzati, rispetto al periodo precedente, per il Sud e le Isole (+5,3%), per il Centro (+1,6%) e per il Nord-Ovest (+1,2%), mentre sono diminuite per il Nord-Est (-1,6%).",
+      "cz": "Vývoz italských regionů – 3. čtvrtletí 2026. Ve 3. čtvrtletí roku 2026 došlo k nárůstu vývozu po očištění od sezónních vlivů ve srovnání s předchozím obdobím v případě jižních oblastí a ostrovů (+5,3 %), střední části země (+1,6 %) a severozápadu (+1,2 %), zatímco na severovýchodě došlo k poklesu (-1,6 %).",
       "origin": "econ"
     },
     {
-      "en": "Labour market - Q3 2026. In Q3 2026 the number of employed persons decreased by 33 thousand, -0.1% compared to Q2",
-      "it": "Mercato del lavoro - terzo trimestre 2026. Nel terzo trimestre del 2026 il numero di persone occupate è diminuito di 33 mila unità, pari a -0,1% rispetto al secondo trimestre",
-      "cz": "Trh práce – 3. čtvrtletí 2026. Ve 3. čtvrtletí roku 2026 se počet zaměstnaných osob snížil o 33 tisíc, což představuje pokles o 0,1 % ve srovnání se 2. čtvrtletím.",
-      "origin": "econ"
-    },
-    {
-      "en": "King Philippe accepts the resignation of Belgian prime minister Bart De Wever following budget negotiations failure. De Wever assumes a caretaker position until a new prime minister is appointed.",
-      "it": "Il re Filippo accetta le dimissioni del primo ministro belga Bart De Wever a seguito del fallimento dei negoziati sul bilancio. De Wever assume la carica di facente funzione fino alla nomina di un nuovo Primo Ministro.",
-      "cz": "Král Filip přijal rezignaci belgického premiéra Barta De Wevera po neúspěšných rozpočtových jednáních. De Wever převezme dočasnou funkci, dokud nebude jmenován nový předseda vlády.",
+      "en": "The European Central Bank announced that design proposal H, based on the theme Rivers and birds: resilience in diversity, has been selected for the next series of euro banknotes.",
+      "it": "La Banca centrale europea ha annunciato che la proposta di bozzetto H, basata sul tema Fiumi e uccelli: resilienza nella diversità, è stata selezionata per la prossima serie di banconote in euro.",
+      "cz": "Evropská centrální banka oznámila, že pro příští sérii eurobankovek byl vybrán návrh H, který vychází z tématu Řeky a ptáci: odolnost v rozmanitosti.",
       "origin": "world"
     },
     {
-      "en": "Moldova's unrecognized separatist region of Transnistria holds presidential elections that are managed by Sheriff. The only two approved candidates are deputy prime minister Vitali Neagu and parliament member Vadim Kravchuk.",
-      "it": "La Transnistria, regione separatista non riconosciuta della Moldavia, tiene le elezioni presidenziali gestite da Sheriff. Gli unici due candidati approvati sono il vice primo ministro Vitali Neagu e il deputato Vadim Kravchuk.",
-      "cz": "V neuznané separatistické oblasti Moldavska Podněstří se konají prezidentské volby, které řídí společnost Sheriff. Jedinými dvěma schválenými kandidáty jsou vicepremiér Vitalij Neagu a poslanec Vadim Kravčuk.",
+      "en": "In preliminary results from yesterday's election in Moldova's unrecognized separatist region of Transnistria, deputy prime minister Vitali Neagu is elected as president.",
+      "it": "Dai risultati preliminari delle elezioni di ieri nella regione separatista non riconosciuta della Transnistria, in Moldavia, risulta eletto presidente il vice primo ministro Vitali Neagu.",
+      "cz": "Podle předběžných výsledků včerejších voleb v neuznané separatistické oblasti Moldavska Podněstří byl zvolen prezidentem vicepremiér Vitalij Neagu.",
       "origin": "world"
     },
     {
-      "en": "Did you know that Chen Le-han helped to crack down on her country's largest amphetamine lab?",
-      "it": "Sapevi che Chen Le-han ha contribuito a smantellare il più grande laboratorio di anfetamine del suo Paese?",
-      "cz": "Věděli jste, že Čchen Le-chan pomohla odhalit největší laboratoř na výrobu amfetaminu ve své zemi?",
+      "en": "Moldova's unrecognized separatist region of Transnistria holds presidential elections. The only two approved candidates are deputy prime minister Vitali Neagu and parliament member Vadim Kravchuk.",
+      "it": "La Transnistria, regione separatista non riconosciuta della Moldavia, tiene le elezioni presidenziali. Gli unici due candidati approvati sono il vice primo ministro Vitali Neagu e il deputato Vadim Kravchuk.",
+      "cz": "V moldavském neuznaném separatistickém regionu Podněstří se konají prezidentské volby. Jedinými dvěma schválenými kandidáty jsou vicepremiér Vitalij Neagu a poslanec Vadim Kravčuk.",
+      "origin": "world"
+    },
+    {
+      "en": "Did you know that (example pictured) are sacred clowns who wear trash and impart wisdom?",
+      "it": "Sapevi che (esempio illustrato) sono pagliacci sacri che indossano rifiuti e trasmettono saggezza?",
+      "cz": "Věděli jste, že (na obrázku) jsou posvátní klauni, kteří nosí odpadky a šíří moudrost?",
       "origin": "dyk"
     },
     {
-      "en": "Did you know that The Guardian described Taylor Swift's \"Cleveland!\" as a \"cut-and-shut of two of her worst songs ever\"?",
-      "it": "Sapevi che The Guardian ha descritto \"Cleveland!\" di Taylor Swift come un \"taglia e cuci di due delle sue peggiori canzoni di sempre\"?",
-      "cz": "Věděli jste, že The Guardian popsal píseň Taylor Swift „Cleveland!“ jako „spojení dvou jejích nejhorších písní všech dob“?",
+      "en": "Did you know that Sena people hunt dusky sengis by forcing them into funnel traps?",
+      "it": "Sapevi che il popolo Sena cattura i sengi scuri costringendoli a entrare in trappole a imbuto?",
+      "cz": "Věděli jste, že lidé z kmenu Sena loví skokany hnědé tím, že je ženou do nálevkovitých pastí?",
       "origin": "dyk"
     }
   ],
-  "article": null,
+  "article": {
+    "topic": "2026 Transnistrian presidential election",
+    "url": "https://en.wikipedia.org/wiki/2026_Transnistrian_presidential_election",
+    "en": "Presidential elections were held in Moldova's unrecognized breakaway region of Transnistria on 13 December 2026. Incumbent president Vadim Krasnoselsky was term-limited and could not seek re-election. Transnistria's election commission stated that Neagu won the election with more than 72% of the vote.",
+    "it": "Il 13 dicembre 2026 si sono svolte le elezioni presidenziali nella regione secessionista non riconosciuta della Transnistria, in Moldavia. Il presidente in carica Vadim Krasnoselsky aveva raggiunto il limite di mandati e non poteva ricandidarsi. La commissione elettorale della Transnistria ha dichiarato che Neagu ha vinto le elezioni con oltre il 72% dei voti.",
+    "cz": "V nepoznané separatistické oblasti Moldavska, Podněstří, se 13. prosince 2026 konaly prezidentské volby. Úřadující prezident Vadim Krasnoselskij dosáhl limitu počtu funkčních období a nemohl usilovat o znovuzvolení. Podle prohlášení podněsterské volební komise vyhrál volby Neagu s více než 72 % hlasů."
+  },
   "shadows": [
     {
       "it": "Il Presidente Petr Pavel ha ricevuto il Primo Ministro indiano Narendra Modi al Castello di Praga.",
@@ -87,34 +106,34 @@
       "phon": "[il pre-zi-DÉN-te petr PÁ-vel a ri-če-VÚ-to il PRÍ-mo mi-NÍST-ro in-DÍA-no na-RÉND-ra MÓ-di al kas-TÉL-lo di PRÁ-ga]"
     },
     {
-      "it": "La Commissione accoglie con favore l'accordo politico sui portafogli europei delle imprese.",
-      "cz": "Komise vítá politickou dohodu o evropských podnikatelských peněženkách.",
-      "phon": "[la kom-mis-SÍO-ne ak-KÓL-je kon fa-VÓ-re lak-KÓR-do po-li-TÍ-ko sui por-TÁ-folj eu-RÓ-pei DÉL-le imp-RÉ-ze]"
+      "it": "Gli stipendi alla CNB aumenteranno del 4,5%.",
+      "cz": "Platy v ČNB se zvýší o 4,5 %.",
+      "phon": "[lj sti-PÉN-di ÁL-la knb au-men-te-RÁN-no del]"
     },
     {
-      "it": "Le obbligazioni verdi NextGenerationEU continuano a sostenere gli investimenti sostenibili in tutta Europa.",
-      "cz": "Zelené dluhopisy NextGenerationEU nadále podporují udržitelné investice v celé Evropě.",
-      "phon": "[le obb-li-ga-CÍO-ni VÉR-di next-dže-ne-ra-TÍO-neu kon-ti-NÚA-no a sos-te-NÉ-re lj in-ves-ti-MÉN-ti sos-te-ni-BÍ-li in TÚT-ta eu-RÓ-pa]"
+      "it": "Indici spaziali dei prezzi al consumo - Anno 2024.",
+      "cz": "Prostorové indexy spotřebitelských cen – rok 2024.",
+      "phon": "[in-DÍ-či spa-CÍA-li dei PRÉC-ci al kon-SÚ-mo ÁN-no]"
     },
     {
-      "it": "Domande e risposte sulla relazione sull'assegnazione e sull'impatto delle obbligazioni verdi NGEU.",
-      "cz": "Otázky a odpovědi týkající se alokace zelených dluhopisů NGEU a zprávy o dopadu.",
-      "phon": "[do-MÁN-de e ris-PÓS-te SÚL-la re-la-CÍO-ne sul-las-se-ňa-CÍO-ne e sul-lim-PÁT-to DÉL-le obb-li-ga-CÍO-ni VÉR-di ndžeu]"
-    },
-    {
-      "it": "Esportazioni delle regioni italiane - terzo trimestre 2026.",
+      "it": "Esportazioni delle regioni italiane - T3 2026.",
       "cz": "Vývoz italských regionů – 3.",
-      "phon": "[es-por-ta-CÍO-ni DÉL-le re-DŽÓ-ni i-ta-LÍA-ne TÉR-co tri-MÉST-re]"
+      "phon": "[es-por-ta-CÍO-ni DÉL-le re-DŽÓ-ni i-ta-LÍA-ne t]"
     },
     {
-      "it": "Mercato del lavoro - terzo trimestre 2026.",
-      "cz": "Trh práce – 3.",
-      "phon": "[mer-KÁ-to del la-VÓ-ro TÉR-co tri-MÉST-re]"
+      "it": "La Transnistria, regione separatista non riconosciuta della Moldavia, tiene le elezioni presidenziali.",
+      "cz": "V moldavském neuznaném separatistickém regionu Podněstří se konají prezidentské volby.",
+      "phon": "[la trans-NÍST-ria re-DŽÓ-ne se-pa-ra-TÍS-ta non ri-ko-no-ŠÚ-ta DÉL-la mol-DÁ-via TÍE-ne le e-le-CÍO-ni pre-zi-den-CÍA-li]"
     },
     {
-      "it": "Sapevi che Chen Le-han ha contribuito a smantellare il più grande laboratorio di anfetamine del suo Paese?",
-      "cz": "Věděli jste, že Čchen Le-chan pomohla odhalit největší laboratoř na výrobu amfetaminu ve své zemi?",
-      "phon": "[sa-PÉ-vi ke ken lean a kont-ri-BÚI-to a sman-tel-LÁ-re il più GRÁN-de la-bo-ra-TÓ-rio di an-fe-ta-MÍ-ne del suo PÁE-ze]"
+      "it": "Sapevi che (esempio illustrato) sono pagliacci sacri che indossano rifiuti e trasmettono saggezza?",
+      "cz": "Věděli jste, že (na obrázku) jsou posvátní klauni, kteří nosí odpadky a šíří moudrost?",
+      "phon": "[sa-PÉ-vi ke e-ZÉM-pio il-lust-RÁ-to SÓ-no pal-JÁK-či SÁK-ri ke in-dos-SÁ-no ri-FÍU-ti e tras-met-TÓ-no sag-DŽÉC-ca]"
+    },
+    {
+      "it": "Sapevi che il popolo Sena cattura i sengi scuri costringendoli a entrare in trappole a imbuto?",
+      "cz": "Věděli jste, že lidé z kmenu Sena loví skokany hnědé tím, že je ženou do nálevkovitých pastí?",
+      "phon": "[sa-PÉ-vi ke il po-PÓ-lo SÉ-na kat-TÚ-ra i SÉN-dži SKÚ-ri kost-rin-džen-DÓ-li a ent-RÁ-re in trap-PÓ-le a im-BÚ-to]"
     }
   ],
   "shadow": {
