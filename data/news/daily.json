@@ -1,27 +1,27 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "source": "Wikipedia: Portál:Aktuality + Portal:Current events (CC BY-SA 4.0)",
-  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_1",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Portal:Current_events/2027_January_2",
   "translator": "MyMemory (Google nedostupný)",
   "stories": [
     {
-      "it": "Nel gruppo di pangolini dello Zoo di Praga è morta una femmina di due anni del raro pangolino dal codino corto di nome Connie.",
+      "it": "La Lituania ha rilevato dall'Irlanda la Presidenza del Consiglio dell'UE per sei mesi.",
+      "cz": "Litva převzala od Irska na půl roku předsednictví Rady EU.",
+      "origin": "cz"
+    },
+    {
+      "it": "Dopo una pausa di diversi anni, in Repubblica Ceca è stata ripristinata la registrazione elettronica delle vendite, che ora si applica anche ai più piccoli imprenditori e ai venditori nei mercati.",
+      "cz": "V Česku se po několikaleté přestávce obnovila elektronická evidence tržeb, která se nově vztahuje také na nejmenší podnikatele a prodejce na trzích.",
+      "origin": "cz"
+    },
+    {
+      "it": "Nel gruppo di pangolini dello Zoo di Praga è morta una femmina di due anni del raro pangolino dal muso lungo, di nome Connie.",
       "cz": "V chovu luskounů v Zoo Praha uhynula dvouletá samička vzácného luskouna krátkoocasého jménem Connie.",
       "origin": "cz"
     },
     {
-      "it": "Una serie di esplosioni in una fabbrica di esplosivi nella città serba di Barič ha ucciso diverse persone e ne ha ferite altre circa 700. Le esplosioni hanno danneggiato gran parte della città e i suoi abitanti sono stati evacuati.",
+      "it": "Una serie di esplosioni in una fabbrica di esplosivi nella città serba di Barič ha ucciso diverse persone e ne ha ferite circa altre 700. Le esplosioni hanno danneggiato gran parte della città e i suoi abitanti sono stati evacuati.",
       "cz": "Série explozí v továrně na výbušniny v srbském městě Barič zabila několik lidí a zranila přibližně 700 dalších. Výbuchy poškodily většinu města a jeho obyvatelé byli evakuováni.",
-      "origin": "cz"
-    },
-    {
-      "it": "Il forte vento ha interrotto la fornitura di energia elettrica a migliaia di abitazioni nella Boemia meridionale e centrale. I vigili del fuoco di entrambe le regioni sono intervenuti per alberi caduti; quelli della Boemia meridionale hanno registrato 50 interventi.",
-      "cz": "Silný vítr přerušil dodávky elektřiny tisícům domácností v jižních a středních Čechách. Hasiči v obou krajích zasahovali u popadaných stromů, jihočeští evidovali 50 výjezdů.",
-      "origin": "cz"
-    },
-    {
-      "it": "Il Presidente Petr Pavel ha ricevuto il Primo Ministro indiano Narendra Modi al Castello di Praga.",
-      "cz": "Prezident Petr Pavel přijal na Pražském hradě indického premiéra Naréndru Módího.",
       "origin": "cz"
     },
     {
@@ -38,20 +38,20 @@
     },
     {
       "en": "Commission marks 20 years of EU membership for Bulgaria and Romania. On 1 January 2027 the European Union will celebrate the 20th anniversary of Bulgaria's and Romania's EU membership.",
-      "it": "La Commissione celebra i 20 anni di adesione all'UE di Bulgaria e Romania. Il 1° gennaio 2027 l'Unione europea celebrerà il 20° anniversario dell'adesione di Bulgaria e Romania all'UE.",
+      "it": "La Commissione celebra i 20 anni di adesione all'UE di Bulgaria e Romania. Il 1° gennaio 2027 l'Unione europea celebrerà il 20° anniversario dell'adesione della Bulgaria e della Romania all'UE.",
       "cz": "Komise si připomíná 20 let členství Bulharska a Rumunska v EU. Dne 1. ledna 2027 oslaví Evropská unie 20. výročí členství Bulharska a Rumunska v EU.",
       "origin": "eu"
     },
     {
       "en": "Less red tape and better conditions for doing business: CNB and Ministry of Finance agree to scrap more unnecessary rules for financial institutions. The Czech National Bank (CNB) and the Ministry of Finance have agreed to cut more red tape. Last year, the CNB abolished 36 unnecessary rules and reporting duties. ...",
-      "it": "Meno burocrazia e condizioni migliori per fare impresa: la CNB e il Ministero delle Finanze concordano di eliminare ulteriori regole superflue per gli istituti finanziari. La Banca Nazionale Ceca (CNB) e il Ministero delle Finanze hanno concordato di ridurre ulteriormente la burocrazia. L'anno scorso, la CNB ha abolito 36 norme e obblighi di rendicontazione superflui.",
+      "it": "Meno burocrazia e condizioni migliori per fare impresa: la CNB e il Ministero delle Finanze concordano di eliminare ulteriori norme superflue per gli istituti finanziari. La Banca Nazionale Ceca (CNB) e il Ministero delle Finanze hanno concordato di ridurre ulteriormente la burocrazia. L'anno scorso, la CNB ha abolito 36 norme e obblighi di rendicontazione superflui.",
       "cz": "Méně byrokracie a lepší podmínky pro podnikání: Česká národní banka (ČNB) a Ministerstvo financí se dohodly na zrušení dalších zbytečných pravidel pro finanční instituce. Česká národní banka (ČNB) a Ministerstvo financí se dohodly na dalším snižování byrokracie. V loňském roce ČNB zrušila 36 zbytečných pravidel a ohlašovacích povinností.",
       "origin": "econ"
     },
     {
       "en": "CNB keeps interest rates unchanged. At its meeting today, the CNB Bank Board kept interest rates unchanged. The two-week repo rate (2W repo rate) thus remains at 4.00%, the discount rate at 3.00% and the Lombard rate at 5.00%. ...",
       "it": "La CNB mantiene invariati i tassi di interesse. Nella riunione odierna, il Consiglio direttivo della CNB ha mantenuto invariati i tassi di interesse. Il tasso repo a due settimane (tasso repo 2S) rimane quindi al 4,00%, il tasso di sconto al 3,00% e il tasso Lombard al 5,00%.",
-      "cz": "ČNB ponechává úrokové sazby beze změny. Bankovní rada ČNB na dnešním zasedání ponechala úrokové sazby beze změny. Dvoutýdenní repo sazba (2T repo sazba) tak zůstává na 4,00 %, diskontní sazba na 3,00 % a lombardní sazba na 5,00 %.",
+      "cz": "ČNB ponechává úrokové sazby beze změny. Bankovní rada ČNB dnes na svém zasedání ponechala úrokové sazby beze změny. Dvoutýdenní repo sazba (2T repo sazba) tak zůstává na 4,00 %, diskontní sazba na 3,00 % a lombardní sazba na 5,00 %.",
       "origin": "econ"
     },
     {
@@ -67,21 +67,9 @@
       "origin": "econ"
     },
     {
-      "en": "United States president Donald Trump orders an increase from 25% to 35% in tariffs on vehicle and automotive part imports from Canada, including non-U.S. components of goods covered by the United States–Mexico–Canada Agreement.",
-      "it": "Il presidente degli Stati Uniti, Donald Trump, ordina un aumento dal 25% al 35% delle tariffe sulle importazioni di veicoli e componenti automobilistici dal Canada, compresi i componenti non statunitensi dei beni coperti dall'Accordo Stati Uniti-Messico-Canada.",
-      "cz": "Prezident Spojených států Donald Trump nařizuje zvýšení cel na dovoz vozidel a automobilových dílů z Kanady z 25 % na 35 %, včetně součástí zboží, na které se vztahuje dohoda mezi Spojenými státy, Mexikem a Kanadou, které nejsou vyrobeny v USA.",
-      "origin": "world"
-    },
-    {
-      "en": "U.S. president Trump issues a proclamation terminating Rwanda's and South Africa's preferential trade benefits under the African Growth and Opportunity Act, effective January 1, 2027, citing their alleged failure to meet the program's eligibility requirements.",
-      "it": "Il presidente degli Stati Uniti Trump emette un proclama che pone fine ai benefici commerciali preferenziali del Ruanda e del Sudafrica nell'ambito dell'African Growth and Opportunity Act (AGOA), con effetto dal 1° gennaio 2027, citando la loro presunta incapacità di soddisfare i requisiti di ammissibilità del programma.",
-      "cz": "Americký prezident Trump vydal prohlášení o ukončení preferenčních obchodních výhod pro Rwandu a Jihoafrickou republiku podle zákona o africkém růstu a příležitostech s účinností od 1. ledna 2027, přičemž jako důvod uvedl údajné nesplnění podmínek způsobilosti pro tento program.",
-      "origin": "world"
-    },
-    {
-      "en": "Bangladesh Bank announces the liquidation of Padma Bank after roughly 89% of its loans defaulted, the first closure of a commercial bank in the country.",
-      "it": "La Bangladesh Bank annuncia la liquidazione della Padma Bank dopo che circa l'89% dei suoi prestiti è stato dichiarato insolvente, trattandosi della prima chiusura di una banca commerciale nel Paese.",
-      "cz": "Banka Bangladéše oznámila likvidaci banky Padma Bank poté, co přibližně 89 % jejích úvěrů bylo v prodlení. Jedná se o první uzavření komerční banky v zemi.",
+      "en": "An intermediate people's court in Guangzhou, China, declares Hengda Real Estate Group, Evergrande Group's principal property development subsidiary, bankrupt after determining that the company cannot repay its debts and lacks sufficient assets to cover its liabilities.",
+      "it": "Un tribunale popolare di grado intermedio di Guangzhou, in Cina, dichiara fallito l'Hengda Real Estate Group, la principale controllata di Evergrande Group nel settore dello sviluppo immobiliare, dopo aver stabilito che la società non è in grado di rimborsare i propri debiti e non dispone di attività sufficienti per coprire le proprie passività.",
+      "cz": "Střední lidový soud v čínském Kantonu prohlásil společnost Hengda Real Estate Group, hlavní dceřinou společnost skupiny Evergrande Group zabývající se výstavbou nemovitostí, za bankrotující poté, co zjistil, že společnost není schopna splatit své dluhy a nemá dostatečný majetek k pokrytí svých závazků.",
       "origin": "world"
     },
     {
@@ -91,36 +79,42 @@
       "origin": "world"
     },
     {
+      "en": "Public Domain Day occurs in international copyright law. Works newly entering the public domain include the 1931 American films Frankenstein and Dracula, the first named appearance of the Disney character Pluto, and the first appearance of the French children's book character Babar the Elephant.",
+      "it": "La Giornata del pubblico dominio rientra nel diritto d'autore internazionale. Le opere che entrano di recente nel pubblico dominio includono i film americani del 1931 Frankenstein e Dracula, la prima apparizione con nome del personaggio Disney Pluto e la prima apparizione del personaggio del libro per bambini francese Babar l'elefante.",
+      "cz": "Den volného díla je součástí mezinárodního autorského práva. Mezi díla, která nově vstupují do veřejné domény, patří americké filmy Frankenstein a Drákula z roku 1931, první jmenovité zobrazení postavy Pluta z produkce společnosti Disney a první zobrazení postavy z francouzské dětské knihy Slona Babara.",
+      "origin": "world"
+    },
+    {
       "en": "The Tobacco and Vapes Act 2026 enters into force in the United Kingdom, banning the sale of cigarettes and tobacco products to anyone born in 2009 or later.",
       "it": "Nel Regno Unito entra in vigore il Tobacco and Vapes Act 2026, che vieta la vendita di sigarette e prodotti del tabacco a chiunque sia nato nel 2009 o successivamente.",
       "cz": "Ve Spojeném království vstupuje v platnost zákon o tabáku a elektronických cigaretách z roku 2026, který zakazuje prodej cigaret a tabákových výrobků všem osobám narozeným v roce 2009 nebo později.",
       "origin": "world"
     },
     {
-      "en": "Did you know that the Guaranty Building , once praised for its \"wealth of ornamentation\", later had its lobby compared to the set of a horror movie?",
-      "it": "Sapevi che il Guaranty Building, un tempo celebrato per la sua \"ricchezza di ornamenti\", in seguito vide il suo atrio paragonato al set di un film horror?",
-      "cz": "Věděli jste, že vstupní hala budovy Guaranty Building, která byla kdysi chválena pro své „bohaté zdobení“, byla později přirovnávána k kulisám hororového filmu?",
+      "en": "Did you know that a sanctuary in the Ligurian Sea has one of the highest densities of whales and dolphins in the Mediterranean?",
+      "it": "Sapevi che un santuario nel Mar Ligure vanta una delle più alte densità di balene e delfini nel Mediterraneo?",
+      "cz": "Věděli jste, že v rezervaci v Ligurském moři žije jedna z největších populací velryb a delfínů ve Středomoří?",
       "origin": "dyk"
     },
     {
-      "en": "Did you know that the Greek Constitution of 1952 included provisions giving women the right to vote and hold office?",
-      "it": "Sapevi che la Costituzione greca del 1952 includeva disposizioni che concedevano alle donne il diritto di voto e di ricoprire cariche pubbliche?",
-      "cz": "Věděli jste, že řecká ústava z roku 1952 obsahovala ustanovení, která ženám udělují právo volit a zastávat úřad?",
+      "en": "Did you know that Bế Văn Đàn used his body to support a comrade's machine gun and instructed him to \"fire at will\"?",
+      "it": "Sapevi che Bế Văn Đàn usò il proprio corpo per sostenere la mitragliatrice di un compagno e gli ordinò di \"sparare a volontà\"?",
+      "cz": "Věděli jste, že Bế Văn Đàn použil své tělo jako oporu pro kulomet svého kamaráda a nařídil mu, aby „střílel podle libosti“?",
       "origin": "dyk"
     }
   ],
   "article": {
-    "topic": "2025–present Canada–United States trade war",
-    "url": "https://en.wikipedia.org/wiki/2025–present_Canada–United_States_trade_war",
-    "en": "On February 1, 2025, a trade war started by the United States against Canada and Mexico began when U.S. president Donald Trump signed orders imposing near-universal tariffs on goods from the two countries entering the United States. The order called for 25 percent tariffs on all imports from Canada except for oil and energy, which would be taxed at 10 percent.\nIn response, then–Canadian prime minister Justin Trudeau said Canada would retaliate with 25 percent tariffs on CA$30 billion (US$20.6 billion) of American goods, which would expand to CA$155 billion (US$106 billion) after three weeks. On February 3, one day before they were set to take effect, both leaders negotiated a one-month delay of the imposition of the tariffs.\nThe U.S.",
-    "it": "Il 1° febbraio 2025 è iniziata una guerra commerciale avviata dagli Stati Uniti contro il Canada e il Messico, quando il presidente statunitense Donald Trump ha firmato decreti che imponevano dazi pressoché universali sulle merci provenienti dai due Paesi in entrata negli Stati Uniti. L'ordine prevedeva l'imposizione di dazi del 25% su tutte le importazioni dal Canada, ad eccezione del petrolio e dei prodotti energetici, che sarebbero stati tassati al 10%. In risposta, l'allora primo ministro canadese Justin Trudeau ha dichiarato che il Canada avrebbe reagito con dazi del 25% su 30 miliardi di dollari canadesi (20,6 miliardi di dollari statunitensi) di merci americane, che sarebbero saliti a 155 miliardi di dollari canadesi (106 miliardi di dollari statunitensi) dopo tre settimane. Il 3 febbraio, un giorno prima della loro entrata in vigore, i due leader hanno negoziato un rinvio di un mese dell'imposizione dei dazi.\nGli Stati Uniti",
-    "cz": "Dne 1. února 2025 začala obchodní válka, kterou Spojené státy zahájily proti Kanadě a Mexiku, když americký prezident Donald Trump podepsal nařízení o zavedení téměř všeobecných cel na zboží z těchto dvou zemí vstupující na území Spojených států. Nařízení stanovilo 25% cla na veškerý dovoz z Kanady s výjimkou ropy a energie, které měly být zdaněny sazbou 10 %. V reakci na to tehdejší kanadský premiér Justin Trudeau prohlásil, že Kanada odpoví uvalením 25% cel na americké zboží v hodnotě 30 miliard kanadských dolarů (20,6 miliardy amerických dolarů), což se po třech týdnech rozšíří na 155 miliard kanadských dolarů (106 miliard amerických dolarů). Dne 3. února, jeden den před plánovaným vstupem celních sazeb v platnost, se oba lídři dohodli na odložení jejich zavedení o jeden měsíc.\nUSA"
+    "topic": "Collapse of Evergrande Group",
+    "url": "https://en.wikipedia.org/wiki/Collapse_of_Evergrande_Group",
+    "en": "Chinese real estate developer Evergrande Group entered into crisis in August 2020 with the introduction of the three red lines policy by Xi Jinping, the general secretary of the Chinese Communist Party, which restricted financial institutions from providing new financing to real estate companies with high debt and high turnover. Evergrande was unable to obtain sufficient funds from financial institutions to repay its debts due to the simultaneous violation of the three red lines. In the same month, Evergrande failed to list in the stock market of mainland China through a reverse takeover of Shenzhen Real Estate.",
+    "it": "La società immobiliare cinese Evergrande Group è entrata in crisi nell'agosto 2020 con l'introduzione della politica delle tre linee rosse da parte di Xi Jinping, segretario generale del Partito Comunista Cinese, che ha impedito agli istituti finanziari di fornire nuovi finanziamenti alle società immobiliari con un elevato livello di indebitamento e un alto fatturato. Evergrande non è riuscita a ottenere finanziamenti sufficienti dagli istituti finanziari per rimborsare i propri debiti a causa della violazione simultanea delle tre linee rosse. Nello stesso mese, Evergrande non è riuscita a quotarsi nel mercato azionario della Cina continentale attraverso un'acquisizione inversa di Shenzhen Real Estate.",
+    "cz": "Čínský realitní developer Evergrande Group se dostal do krize v srpnu 2020 po zavedení politiky tří červených čar generálním tajemníkem Komunistické strany Číny Si Ťin-pchingem, která finančním institucím zakázala poskytovat nové financování realitním společnostem s vysokým zadlužením a vysokým obratem. Společnost Evergrande nebyla schopna získat od finančních institucí dostatečné finanční prostředky na splacení svých dluhů z důvodu současného porušení tří červených linií. Ve stejném měsíci se společnosti Evergrande nepodařilo vstoupit na akciový trh pevninské Číny prostřednictvím zpětného převzetí společnosti Shenzhen Real Estate."
   },
   "shadows": [
     {
-      "it": "Il Presidente Petr Pavel ha ricevuto il Primo Ministro indiano Narendra Modi al Castello di Praga.",
-      "cz": "Prezident Petr Pavel přijal na Pražském hradě indického premiéra Naréndru Módího.",
-      "phon": "[il pre-zi-DÉN-te petr PÁ-vel a ri-če-VÚ-to il PRÍ-mo mi-NÍST-ro in-DÍA-no na-RÉND-ra MÓ-di al kas-TÉL-lo di PRÁ-ga]"
+      "it": "La Lituania ha rilevato dall'Irlanda la Presidenza del Consiglio dell'UE per sei mesi.",
+      "cz": "Litva převzala od Irska na půl roku předsednictví Rady EU.",
+      "phon": "[la li-TÚA-nia a ri-le-VÁ-to dal-lir-LÁN-da la pre-zi-DÉN-ca del kon-SÍL-jo DÉL-lue per sei MÉ-zi]"
     },
     {
       "it": "Iniziano ad applicarsi gli accordi commerciali e di investimento UE-Indonesia.",
@@ -146,11 +140,21 @@
       "it": "Concorso internazionale di manifesti statistici ISLP 2026-2027.",
       "cz": "Mezinárodní soutěž statistických plakátů ISLP 2026–2027.",
       "phon": "[kon-KÓR-so in-ter-na-cio-NÁ-le di ma-ni-FÉS-ti sta-tis-TÍ-či islp]"
+    },
+    {
+      "it": "La Giornata del pubblico dominio rientra nel diritto d'autore internazionale.",
+      "cz": "Den volného díla je součástí mezinárodního autorského práva.",
+      "phon": "[la džor-NÁ-ta del pubb-LÍ-ko do-MÍ-nio RÍENT-ra nel di-RÍT-to dau-TÓ-re in-ter-na-cio-NÁ-le]"
+    },
+    {
+      "it": "Sapevi che un santuario nel Mar Ligure vanta una delle più alte densità di balene e delfini nel Mediterraneo?",
+      "cz": "Věděli jste, že v rezervaci v Ligurském moři žije jedna z největších populací velryb a delfínů ve Středomoří?",
+      "phon": "[sa-PÉ-vi ke un san-TÚA-rio nel mar li-GÚ-re VÁN-ta u-na DÉL-le più ÁL-te den-si-TÁ di ba-LÉ-ne e del-FÍ-ni nel me-di-ter-RÁ-neo]"
     }
   ],
   "shadow": {
-    "it": "Il Presidente Petr Pavel ha ricevuto il Primo Ministro indiano Narendra Modi al Castello di Praga.",
-    "cz": "Prezident Petr Pavel přijal na Pražském hradě indického premiéra Naréndru Módího.",
-    "phon": "[il pre-zi-DÉN-te petr PÁ-vel a ri-če-VÚ-to il PRÍ-mo mi-NÍST-ro in-DÍA-no na-RÉND-ra MÓ-di al kas-TÉL-lo di PRÁ-ga]"
+    "it": "La Lituania ha rilevato dall'Irlanda la Presidenza del Consiglio dell'UE per sei mesi.",
+    "cz": "Litva převzala od Irska na půl roku předsednictví Rady EU.",
+    "phon": "[la li-TÚA-nia a ri-le-VÁ-to dal-lir-LÁN-da la pre-zi-DÉN-ca del kon-SÍL-jo DÉL-lue per sei MÉ-zi]"
   }
 }
